@@ -7,7 +7,7 @@ to understand how it behaves.
 
 In Logic: a MIDI FX slot of a Software Instrument track, **Audio Units > particledots > Quids Axonanon**.
 
-Status: **version 0.1.0 (milestone 1 of 1), built, not yet tested in Logic.**
+Status: **version 0.1.0 (milestone 1 of 1), finished. Tested in Logic Pro on 2026-12-23, on both Macs: everything works as described.**
 
 ## What it does
 
@@ -175,6 +175,20 @@ redraws itself only if it changed.
 | `plugin/` | What Logic sees, the control list (`Parameters`) and the panel (`PluginEditor`, `Controls`, `Style`; fonts with their licences). |
 | `check/` | `QaxCheck`: tests the plugin layer without a host; `golden/` holds the control list and a saved state of each version. |
 | `tools/` | The mapper, the shared installer, `INSTALL.txt`. |
+
+## Tested in Logic
+
+Version 0.1.0 (commit e72cb1b), 2026-12-23, by Bryn Corbett, on an M4 Mac mini (macOS Tahoe, Logic Pro 11.2.2) and an Intel Mac
+(macOS 12.7.8, Logic Pro 10.7.8). Every step of the test list worked as described on both:
+
+1. It installs with the shared installer and shows up in Logic.
+2. First load: Play, no key held: four voices enter one after another, in C minor.
+3. A cycle of 8 bars is the same on each pass, and Stop leaves it silent.
+4. The presets Plain Canon, Low Loop, Standing Wave and Giant Axon play; Scale and Key stay as they were.
+5. Linear and Nonlinear turned all the way down and up while it plays: simpler, then wilder again; no hanging note.
+6. Zoom and Key are kept when the project is saved, closed and opened again.
+7. Into Vates IV (slot 7, "Notes + quantize" on all four channels): four voices, and Harmony changes their scale.
+8. The Stage 1 CC moves a filter cutoff through the mapper.
 
 ## Checks run on every push (each one can turn the build red)
 
