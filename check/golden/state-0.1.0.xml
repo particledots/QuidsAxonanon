@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<EightBitQaxucked zoom="3" pluginVersion="0.1.0">
+  <PARAM id="cc1Number" value="6.0"/>
+  <PARAM id="cc1On" value="1.0"/>
+  <PARAM id="cc2Number" value="13.0"/>
+  <PARAM id="cc2On" value="1.0"/>
+  <PARAM id="cc3Number" value="20.0"/>
+  <PARAM id="cc3On" value="1.0"/>
+  <PARAM id="cc4Number" value="27.0"/>
+  <PARAM id="cc4On" value="1.0"/>
+  <PARAM id="ccChannel" value="3.0"/>
+  <PARAM id="key" value="8.0"/>
+  <PARAM id="length" value="40.0"/>
+  <PARAM id="level" value="45.0"/>
+  <PARAM id="lfoRate" value="2.0"/>
+  <PARAM id="lfoShape" value="1.0"/>
+  <PARAM id="linear" value="59.0"/>
+  <PARAM id="lowest" value="45.0"/>
+  <PARAM id="nonlinear" value="66.0"/>
+  <PARAM id="notes" value="1.0"/>
+  <PARAM id="offset" value="-4.5"/>
+  <PARAM id="order" value="1.0"/>
+  <PARAM id="plays" value="1.0"/>
+  <PARAM id="preset" value="11.0"/>
+  <PARAM id="range" value="5.0"/>
+  <PARAM id="restart" value="3.0"/>
+  <PARAM id="scale" value="17.0"/>
+  <PARAM id="source" value="1.0"/>
+  <PARAM id="step" value="3.0"/>
+  <PARAM id="voice1Channel" value="2.0"/>
+  <PARAM id="voice1Octave" value="1.0"/>
+  <PARAM id="voice1On" value="0.0"/>
+  <PARAM id="voice1Velocity" value="38.0"/>
+  <PARAM id="voice2Channel" value="8.0"/>
+  <PARAM id="voice2Octave" value="0.0"/>
+  <PARAM id="voice2On" value="0.0"/>
+  <PARAM id="voice2Velocity" value="45.0"/>
+  <PARAM id="voice3Channel" value="15.0"/>
+  <PARAM id="voice3Octave" value="0.0"/>
+  <PARAM id="voice3On" value="0.0"/>
+  <PARAM id="voice3Velocity" value="52.0"/>
+  <PARAM id="voice4Channel" value="6.0"/>
+  <PARAM id="voice4Octave" value="1.0"/>
+  <PARAM id="voice4On" value="0.0"/>
+  <PARAM id="voice4Velocity" value="59.0"/>
+</EightBitQaxucked>

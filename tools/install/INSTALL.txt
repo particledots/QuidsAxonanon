@@ -1,0 +1,48 @@
+Quids Axonanon, version 0.1.0: install and set up
+
+INSTALL (once per Mac)
+1. Unzip.
+2. Open Terminal and run:   xattr -dr com.apple.quarantine ~/Downloads/QuidsAxonanon-macOS/*
+   (adjust the path if you unzipped elsewhere; this clears the "downloaded from internet" block)
+3. Double-click Install-Unofficial-Plugin.command in this folder. It asks for your Mac password once and installs the
+   Audio Unit (QuidsAxonanon.component) for all users. It does not install the VST3.
+4. Open Logic. If Quids Axonanon is missing: Settings > Plug-in Manager, select Quids Axonanon, Reset & Rescan Selection.
+
+FIRST TRY (no key and no mapper needed)
+5. Make a Software Instrument track with any instrument. Click an empty MIDI FX slot (above the instrument):
+   Audio Units > particledots > Quids Axonanon.
+6. Press Play. Four voices enter one after another and play in C minor. It only runs while Logic plays.
+
+THE MAPPER (once per Mac; only if you want the four stages to move knobs)
+Logic has no CV, so Quids Axonanon can send its four stages as MIDI CC, and a Scripter script turns them into knob moves.
+7. On that track, in the MIDI FX slot below Quids Axonanon: Scripter.
+8. In Scripter, click "Open Script in Editor". Select everything in the editor and delete it.
+9. Open "Quids Axonanon Mapper (paste into Scripter).txt" from this folder, select all, copy, paste it into the Script
+   Editor, click "Run Script", and close the editor.
+10. In Scripter's preset menu (top of its window) choose "Save As..." and call it Quids Axonanon Mapper.
+    From now on it is in Scripter's preset menu on this Mac.
+
+EACH TRACK
+11. MIDI FX slot: Quids Axonanon, with the lamps you want lit under CC OUTPUTS. A slot below it: Scripter with the
+    Quids Axonanon Mapper preset.
+12. In Scripter: set "Lane 1 source" to Stage 1, 2, 3 or 4. Open "Lane 1 target", choose "Learn plug-in parameter", then
+    move once the knob you want moved (for example the instrument's filter cutoff).
+13. "Lane 1 min %" and "Lane 1 max %" set how far that knob sweeps (max below min turns it upside down).
+    Up to 8 lanes per Scripter; for more, add a second Scripter with the same preset below the first.
+Its CC (channel 9: CC 20 to 23 and 52 to 55) stop at the mapper; notes and everything else pass through.
+
+INTO VATES IV
+14. MIDI FX slot: Quids Axonanon, Scale on Chromatic. The slot below it: Vates IV. In Vates IV load slot 7 "Bank: modes",
+    then select each of its four channels in turn and set MIDI (Expand) Mode to "Notes + quantize", Interaction None.
+    Now Vates IV's Harmony chooses the scale of all four voices.
+
+GOOD TO KNOW
+- Knobs: drag up or down; hold Shift for fine moves; double-click for the default. Octave, Velocity, Channel and the CC
+  numbers: drag the number up or down; double-click for the default.
+- The liveliest place is Linear above 65% with Nonlinear above 20%. Both at zero: a plain canon of the source.
+- Restart: the stages are emptied and everything begins again every so many bars. So the same bar always plays the same notes.
+- Source Keys and LFO + keys: the keys you play go into stage 1 and are not heard themselves.
+- Preset: Init and twelve presets. They never change Scale, Key, the channels or the CC outputs. Choosing the preset already
+  shown loads it again.
+- Dimmed controls do nothing with the present settings.
+- Two particledots plugins on one track must be set to different CC channels (they are, unless you change them).

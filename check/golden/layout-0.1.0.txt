@@ -1,0 +1,43 @@
+0 step v1 | Step | range 0.000..11.000 step 1.000 | default 7.000 | choices 4 bars;2 bars;1 bar;1/2;1/2T;1/4;1/4T;1/8;1/8T;1/16;1/16T;1/32
+1 restart v1 | Restart | range 0.000..6.000 step 1.000 | default 4.000 | choices Off;1 bar;2 bars;4 bars;8 bars;16 bars;32 bars
+2 order v1 | Order | range 0.000..1.000 step 1.000 | default 0.000 | choices Module;Classic
+3 source v1 | Source | range 0.000..3.000 step 1.000 | default 0.000 | choices LFO;Keys;LFO + keys;Random
+4 lfoShape v1 | LFO shape | range 0.000..4.000 step 1.000 | default 0.000 | choices Sine;Triangle;Saw up;Saw down;Square
+5 lfoRate v1 | LFO rate | range 0.000..11.000 step 1.000 | default 5.000 | choices 1/4;1/2;1 bar;2 bars;3 bars;4 bars;5 bars;6 bars;8 bars;12 bars;16 bars;32 bars
+6 level v1 | Level | range 0.000..100.000 step 1.000 | default 80.000
+7 offset v1 | Offset | range -5.000..5.000 step 0.100 | default 1.500
+8 linear v1 | Linear | range 0.000..100.000 step 1.000 | default 80.000
+9 nonlinear v1 | Nonlinear | range 0.000..100.000 step 1.000 | default 40.000
+10 scale v1 | Scale | range 0.000..27.000 step 1.000 | default 5.000 | choices Major (Ionian);Dorian;Phrygian;Lydian;Mixolydian;Aeolian (Natural Minor);Locrian;Harmonic Minor;Melodic Minor;Harmonic Major;Hungarian Minor;Phrygian Dominant;Double Harmonic (Byzantine);Neapolitan Minor;Neapolitan Major;Enigmatic;Major Pentatonic;Minor Pentatonic;Blues;Hirajoshi;In Sen;Kumoi;Iwato;Whole Tone;Octatonic (Whole-Half);Octatonic (Half-Whole);Prometheus;Chromatic
+11 key v1 | Key | range 0.000..11.000 step 1.000 | default 0.000 | choices C;C#;D;D#;E;F;F#;G;G#;A;A#;B
+12 notes v1 | Notes | range 0.000..2.000 step 1.000 | default 0.000 | choices Whole scale;Triad;Seventh
+13 lowest v1 | Lowest note | range 12.000..72.000 step 1.000 | default 36.000
+14 range v1 | Range | range 0.000..5.000 step 1.000 | default 3.000 | choices 1 octave;2 octaves;3 octaves;4 octaves;5 octaves;6 octaves
+15 voice1On v1 | Voice 1 on | range 0.000..1.000 step 1.000 | default 1.000 | switch
+16 voice2On v1 | Voice 2 on | range 0.000..1.000 step 1.000 | default 1.000 | switch
+17 voice3On v1 | Voice 3 on | range 0.000..1.000 step 1.000 | default 1.000 | switch
+18 voice4On v1 | Voice 4 on | range 0.000..1.000 step 1.000 | default 1.000 | switch
+19 voice1Octave v1 | Voice 1 octave | range -3.000..3.000 step 1.000 | default 0.000
+20 voice2Octave v1 | Voice 2 octave | range -3.000..3.000 step 1.000 | default 1.000
+21 voice3Octave v1 | Voice 3 octave | range -3.000..3.000 step 1.000 | default -1.000
+22 voice4Octave v1 | Voice 4 octave | range -3.000..3.000 step 1.000 | default 0.000
+23 voice1Velocity v1 | Voice 1 velocity | range 1.000..127.000 step 1.000 | default 96.000
+24 voice2Velocity v1 | Voice 2 velocity | range 1.000..127.000 step 1.000 | default 96.000
+25 voice3Velocity v1 | Voice 3 velocity | range 1.000..127.000 step 1.000 | default 96.000
+26 voice4Velocity v1 | Voice 4 velocity | range 1.000..127.000 step 1.000 | default 96.000
+27 voice1Channel v1 | Voice 1 channel | range 1.000..16.000 step 1.000 | default 1.000
+28 voice2Channel v1 | Voice 2 channel | range 1.000..16.000 step 1.000 | default 2.000
+29 voice3Channel v1 | Voice 3 channel | range 1.000..16.000 step 1.000 | default 3.000
+30 voice4Channel v1 | Voice 4 channel | range 1.000..16.000 step 1.000 | default 4.000
+31 plays v1 | Plays | range 0.000..2.000 step 1.000 | default 0.000 | choices When the note changes;On each turn;On every step
+32 length v1 | Length | range 5.000..100.000 step 1.000 | default 80.000
+33 cc1On v1 | Stage 1 CC on | range 0.000..1.000 step 1.000 | default 0.000 | switch
+34 cc2On v1 | Stage 2 CC on | range 0.000..1.000 step 1.000 | default 0.000 | switch
+35 cc3On v1 | Stage 3 CC on | range 0.000..1.000 step 1.000 | default 0.000 | switch
+36 cc4On v1 | Stage 4 CC on | range 0.000..1.000 step 1.000 | default 0.000 | switch
+37 cc1Number v1 | Stage 1 CC number | range 0.000..31.000 step 1.000 | default 20.000
+38 cc2Number v1 | Stage 2 CC number | range 0.000..31.000 step 1.000 | default 21.000
+39 cc3Number v1 | Stage 3 CC number | range 0.000..31.000 step 1.000 | default 22.000
+40 cc4Number v1 | Stage 4 CC number | range 0.000..31.000 step 1.000 | default 23.000
+41 ccChannel v1 | CC channel | range 1.000..16.000 step 1.000 | default 9.000
+42 preset v1 | Preset | range 0.000..12.000 step 1.000 | default 0.000 | choices Init;Plain Canon;Slow Tide;Falling Echo;Soft Fold;Glass Turns;Low Loop;Classic Drift;Under Your Hand;Five Bar Wheel;Dice Canon;Standing Wave;Giant Axon
